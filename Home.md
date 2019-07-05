@@ -1,5 +1,6 @@
-Building
+[Building](https://github.com/VSharp-team/VSharp/wiki/Building): environment for the contributing to the project
 
-Useful links
+[Research](https://github.com/VSharp-team/VSharp/wiki/Research): publications, talks, etc.
 
-Research
+[Useful links](https://github.com/VSharp-team/VSharp/wiki/Useful-links): .NET specifications
+
