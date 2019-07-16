@@ -5,4 +5,4 @@
 4. ECOOP 2019 (to be published)
 5. FMCAD 2019 (to be published)
 ## Talks
-1. Novosibirsk workshop
+1.  Relational invariants as solutions of non-linear constrained Hoare clauses systems. Guest talk at PSSV-2019. July 2, 2019.
