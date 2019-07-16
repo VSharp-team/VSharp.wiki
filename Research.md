@@ -5,4 +5,4 @@
 4. Misonizhnik, A. and Mordvinov, D., 2019. On Satisfiability of Nominal Subtyping with Variance. In 33rd European Conference on Object-Oriented Programming (ECOOP 2019). Schloss Dagstuhl-Leibniz-Zentrum fuer Informatik.
 5. FMCAD 2019 (to be published)
 ## Talks
-1.  Relational invariants as solutions of non-linear constrained Hoare clauses systems. Guest talk at PSSV-2019. July 2, 2019.
+1. Mordvinov, D. Relational invariants as solutions of non-linear constrained Hoare clauses systems. Guest talk at PSSV-2019. July 2, 2019.
